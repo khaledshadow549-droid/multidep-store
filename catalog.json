@@ -1,6 +1,6 @@
 {
   "format": "multidep.templatestore",
-  "v": 1795787651,
+  "v": 1795800889,
   "packs": [
     {
       "id": "golden_nebula",
@@ -88,6 +88,109 @@
         "url": "https://khaledshadow549-droid.github.io/multidep-store/files/golden_nebula-v1.mdv",
         "size": 4353915,
         "sha256": "125c5178014324b2351194e1be880502b5faefb2c5823076cfba39141931aafc",
+        "encrypted": true
+      }
+    },
+    {
+      "id": "ocean_drone",
+      "name": "OCEAN DRONE · أمواج من السماء",
+      "nameEn": "Ocean Drone",
+      "description": "صورك تذوب داخل الأمواج: تتموج مع الماء ويمر الزبد فوقها، فوق مشهد جوي لأمواج تتكسر على شاطئ رملي أسود.",
+      "category": "TRAVEL",
+      "priceCents": 100,
+      "version": 1,
+      "previewUrl": "",
+      "template": {
+        "v": 1,
+        "id": "s_ocean_drone",
+        "name": "OCEAN DRONE · أمواج من السماء",
+        "category": "TRAVEL",
+        "description": "صورك تذوب داخل الأمواج: تتموج مع الماء ويمر الزبد فوقها، فوق مشهد جوي لأمواج تتكسر على شاطئ رملي أسود.",
+        "suits": "صور السفر والصيف والبحر والذكريات (3 إلى 8 صور)",
+        "genre": "CHILL",
+        "bpm": 96,
+        "look": "NONE",
+        "lookAmount": 0.5,
+        "defaultTitle": "",
+        "sfx": false,
+        "custom": true,
+        "singlePhotoOnly": false,
+        "backdrop": true,
+        "backdropUri": "",
+        "overlayAlpha": 0.800000011920929,
+        "overlayStyle": "SOFT",
+        "slots": [
+          {
+            "beats": 5,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "ZOOM_IN",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "INTRO",
+            "text": {
+              "text": "{title}",
+              "anim": "FADE",
+              "style": "ELEGANT",
+              "pos": "TOP",
+              "size": 1.149999976158142,
+              "offsetBeats": 0.5,
+              "beats": 4.5,
+              "color": -1
+            }
+          },
+          {
+            "beats": 4.75,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "PAN_LEFT",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "BUILD",
+            "text": null
+          },
+          {
+            "beats": 4.75,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "DRIFT",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "DROP",
+            "text": null
+          },
+          {
+            "beats": 4.699999809265137,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "ZOOM_OUT",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "OUTRO",
+            "text": null
+          }
+        ]
+      },
+      "video": {
+        "url": "https://khaledshadow549-droid.github.io/multidep-store/files/ocean_drone-v1.mdv",
+        "size": 9692040,
+        "sha256": "71d8131c576f0cdabdceb91761434ec15286a2e3db0f688d1ffc3def41fce4dc",
         "encrypted": true
       }
     }

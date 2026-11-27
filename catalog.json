@@ -1,0 +1,95 @@
+{
+  "format": "multidep.templatestore",
+  "v": 1795787651,
+  "packs": [
+    {
+      "id": "golden_nebula",
+      "name": "GOLDEN NEBULA · سديم ذهبي",
+      "nameEn": "Golden Nebula",
+      "description": "صورك تظهر بشفافية فوق سديم بنفسجي تتصاعد فيه جزيئات ذهبية متلألئة وشعاع ضوء يعبر ببطء.",
+      "category": "TRENDING",
+      "priceCents": 100,
+      "version": 1,
+      "previewUrl": "",
+      "template": {
+        "v": 1,
+        "id": "s_golden_nebula",
+        "name": "GOLDEN NEBULA · سديم ذهبي",
+        "category": "TRENDING",
+        "description": "صورك تظهر بشفافية فوق سديم بنفسجي تتصاعد فيه جزيئات ذهبية متلألئة وشعاع ضوء يعبر ببطء.",
+        "suits": "3 صور (بورتريه، ذكريات، مناسبات)",
+        "genre": "CINEMATIC",
+        "bpm": 96,
+        "look": "NONE",
+        "lookAmount": 0.5,
+        "defaultTitle": "",
+        "sfx": false,
+        "custom": true,
+        "singlePhotoOnly": false,
+        "backdrop": true,
+        "backdropUri": "",
+        "overlayAlpha": 0.699999988079071,
+        "overlayStyle": "SOFT",
+        "slots": [
+          {
+            "beats": 5.5,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "ZOOM_IN",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "INTRO",
+            "text": {
+              "text": "{title}",
+              "anim": "FADE",
+              "style": "ELEGANT",
+              "pos": "TOP",
+              "size": 1.149999976158142,
+              "offsetBeats": 0.5,
+              "beats": 4,
+              "color": -1
+            }
+          },
+          {
+            "beats": 5.5,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "DRIFT",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "BUILD",
+            "text": null
+          },
+          {
+            "beats": 5,
+            "media": "PHOTO",
+            "tr": "CUT",
+            "fx": "NONE",
+            "fxAmount": 0.699999988079071,
+            "motion": "ZOOM_OUT",
+            "speed": 1,
+            "collage": null,
+            "collageAnim": "POP",
+            "reuse": [],
+            "section": "DROP",
+            "text": null
+          }
+        ]
+      },
+      "video": {
+        "url": "https://khaledshadow549-droid.github.io/multidep-store/files/golden_nebula-v1.mdv",
+        "size": 4353915,
+        "sha256": "125c5178014324b2351194e1be880502b5faefb2c5823076cfba39141931aafc",
+        "encrypted": true
+      }
+    }
+  ]
+}

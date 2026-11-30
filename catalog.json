@@ -1,6 +1,6 @@
 {
   "format": "multidep.templatestore",
-  "v": 1795811606,
+  "v": 1796073776,
   "packs": [
     {
       "id": "golden_nebula",
@@ -192,6 +192,52 @@
         "size": 9692040,
         "sha256": "71d8131c576f0cdabdceb91761434ec15286a2e3db0f688d1ffc3def41fce4dc",
         "encrypted": true
+      }
+    },
+    {
+      "id": "shape_steps",
+      "name": "SHAPE STEPS · كشف على الإيقاع",
+      "nameEn": "SHAPE STEPS · Reveal on the beat",
+      "description": "كل صورة تُبنى من أشكال تظهر واحداً واحداً مع ضربات الأغنية: ضربة خفيفة = شكل، متوسطة = شكلان، قوية = الصورة كاملة.",
+      "category": "MONTAGE",
+      "priceCents": 0,
+      "version": 1,
+      "previewUrl": "previews/shape_steps.jpg",
+      "kind": "montage",
+      "montage": {
+        "engine": "steps",
+        "id": "shape_steps",
+        "name": "SHAPE STEPS · كشف على الإيقاع",
+        "emoji": "🟩",
+        "description": "كل صورة تُبنى من أشكال تظهر واحداً واحداً مع ضربات الأغنية: ضربة خفيفة = شكل، متوسطة = شكلان، قوية = الصورة كاملة.",
+        "color1": 4278848010,
+        "color2": 4282244170,
+        "look": "VIVID",
+        "lookAmount": 0.30000001192092896,
+        "genre": "LOFI",
+        "motions": [
+          "ZOOM_IN",
+          "ZOOM_OUT"
+        ],
+        "patterns": [],
+        "titleStyle": "OUTLINE",
+        "titleAnim": "POP",
+        "titlePos": "BOTTOM",
+        "minSec": 10,
+        "maxSec": 60,
+        "tags": "صور · ترند · إيقاع · شاشة خضراء",
+        "song": {
+          "name": "Shape Steps · 80 BPM",
+          "bpm": 80,
+          "beatOffsetMs": 1340,
+          "credit": "Open-source beat (80 BPM)"
+        }
+      },
+      "video": {
+        "url": "https://khaledshadow549-droid.github.io/multidep-store/files/shape_steps-v1.m4a",
+        "size": 687107,
+        "sha256": "f95373137a8063a942e458a664d1e315e20ee966551300dfca76d3bdeb8f5545",
+        "encrypted": false
       }
     }
   ],

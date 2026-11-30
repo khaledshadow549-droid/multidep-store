@@ -1,0 +1,10 @@
+{
+  "unlockUrl": "https://multidep-pay.khaledshadow549.workers.dev",
+  "evm": "0x97936C0B5c19bcCF97899BAf6fcF63f37DD0e6D3",
+  "sol": "CezkeVeNsairqjXtC3XbndKCSSZPaGFcLqy86wJZxbbR",
+  "license": {
+    "monthly": 300,
+    "yearly": 1500,
+    "lifetime": 3000
+  }
+}

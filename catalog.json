@@ -1,6 +1,6 @@
 {
   "format": "multidep.templatestore",
-  "v": 1796073776,
+  "v": 1796104277,
   "packs": [
     {
       "id": "golden_nebula",
@@ -223,6 +223,7 @@
         "titleStyle": "OUTLINE",
         "titleAnim": "POP",
         "titlePos": "BOTTOM",
+        "labels": [],
         "minSec": 10,
         "maxSec": 60,
         "tags": "صور · ترند · إيقاع · شاشة خضراء",
@@ -238,6 +239,76 @@
         "size": 687107,
         "sha256": "f95373137a8063a942e458a664d1e315e20ee966551300dfca76d3bdeb8f5545",
         "encrypted": false
+      }
+    },
+    {
+      "id": "zoom_through",
+      "name": "ZOOM THROUGH · اندفاع عبر الصور",
+      "nameEn": "ZOOM THROUGH · Rush through your photos",
+      "description": "تُبنى الصور بالأشكال وبطاقات مائلة تكبر على الضربات، ثم فسيفساء، ثم اندفاع عبر الصور على كل ضربة قوية مع أرقام فصول.",
+      "category": "MONTAGE",
+      "priceCents": 100,
+      "version": 1,
+      "previewUrl": "previews/zoom_through.jpg",
+      "kind": "montage",
+      "montage": {
+        "engine": "zoom",
+        "id": "zoom_through",
+        "name": "ZOOM THROUGH · اندفاع عبر الصور",
+        "emoji": "🌀",
+        "description": "تُبنى الصور بالأشكال وبطاقات مائلة تكبر على الضربات، ثم فسيفساء، ثم اندفاع عبر الصور على كل ضربة قوية مع أرقام فصول.",
+        "color1": 4278921788,
+        "color2": 4293954084,
+        "look": "CINEMATIC",
+        "lookAmount": 0.5,
+        "genre": "CINEMATIC",
+        "motions": [
+          "ZOOM_IN",
+          "PAN_LEFT",
+          "ZOOM_OUT",
+          "PAN_RIGHT"
+        ],
+        "patterns": [],
+        "titleStyle": "ELEGANT",
+        "titleAnim": "FADE",
+        "titlePos": "CENTER",
+        "labels": [
+          "ONE",
+          "TWO",
+          "THREE",
+          "FOUR",
+          "FIVE",
+          "SIX",
+          "SEVEN",
+          "EIGHT",
+          "NINE",
+          "TEN",
+          "ELEVEN",
+          "TWELVE",
+          "THIRTEEN",
+          "FOURTEEN",
+          "FIFTEEN",
+          "SIXTEEN",
+          "SEVENTEEN",
+          "EIGHTEEN",
+          "NINETEEN",
+          "TWENTY"
+        ],
+        "minSec": 10,
+        "maxSec": 60,
+        "tags": "سفر · طبيعة · مغامرة · ترند",
+        "song": {
+          "name": "Zoom Through · 83 BPM",
+          "bpm": 83,
+          "beatOffsetMs": 510,
+          "credit": "Free music"
+        }
+      },
+      "video": {
+        "url": "https://khaledshadow549-droid.github.io/multidep-store/files/zoom_through-v1.mdv",
+        "size": 741491,
+        "sha256": "cca92a817738255227fc7f7b1a90c78b10a075c0e4c5e26db0f9218f9641f44b",
+        "encrypted": true
       }
     }
   ],
